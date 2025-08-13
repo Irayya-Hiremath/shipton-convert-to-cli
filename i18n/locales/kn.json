@@ -1,0 +1,115 @@
+{
+  "common": {
+    "continue": "ಮುಂದುವರಿಸಿ",
+    "back": "ಹಿಂದೆ",
+    "done": "ಮುಗಿದಿದೆ",
+    "cancel": "ರದ್ದುಮಾಡಿ",
+    "save": "ಉಳಿಸಿ",
+    "delete": "ಅಳಿಸಿ",
+    "edit": "ಸಂಪಾದಿಸಿ",
+    "upload": "ಅಪ್ಲೋಡ್ ಮಾಡಿ",
+    "select": "ಆಯ್ಕೆಮಾಡಿ",
+    "required": "ಅಗತ್ಯ"
+  },
+  "language": {
+    "selectLanguage": "ನಿಮ್ಮ ಅಪ್ಲಿಕೇಶನ್ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "language": "ಭಾಷೆ"
+  },
+  "phoneVerification": {
+    "title": "ಫೋನ್ ಪರಿಶೀಲನೆ",
+    "enterPhoneNumber": "ನಿಮ್ಮ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ",
+    "phoneNumber": "ಫೋನ್ ಸಂಖ್ಯೆ",
+    "sendOtp": "OTP ಕಳುಹಿಸಿ",
+    "resendOtp": "OTP ಮರುಕಳುಹಿಸಿ"
+  },
+  "otpVerification": {
+    "title": "OTP ಪರಿಶೀಲನೆ",
+    "enterOtp": "ನಿಮ್ಮ ಫೋನ್‌ಗೆ ಕಳುಹಿಸಲಾದ OTP ಅನ್ನು ನಮೂದಿಸಿ",
+    "otp": "OTP",
+    "verifyOtp": "OTP ಪರಿಶೀಲಿಸಿ",
+    "didntReceiveOtp": "OTP ಸಿಗಲಿಲ್ಲ?"
+  },
+  "terms": {
+    "title": "ನಿಯಮಗಳು ಮತ್ತು ಷರತ್ತುಗಳು",
+    "acceptTerms": "ನಾನು ನಿಯಮಗಳು ಮತ್ತು ಷರತ್ತುಗಳನ್ನು ಸ್ವೀಕರಿಸುತ್ತೇನೆ",
+    "readTerms": "ದಯವಿಟ್ಟು ನಿಯಮಗಳು ಮತ್ತು ಷರತ್ತುಗಳನ್ನು ಓದಿ ಮತ್ತು ಸ್ವೀಕರಿಸಿ"
+  },
+  "ownerDetails": {
+    "title": "ಮಾಲೀಕರ ವಿವರಗಳು",
+    "fullName": "ಪೂರ್ಣ ಹೆಸರು",
+    "email": "ಇಮೇಲ್",
+    "address": "ವಿಳಾಸ",
+    "city": "ನಗರ",
+    "state": "ರಾಜ್ಯ",
+    "pincode": "ಪಿನ್‌ಕೋಡ್",
+    "enterFullName": "ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+    "enterEmail": "ನಿಮ್ಮ ಇಮೇಲ್ ವಿಳಾಸವನ್ನು ನಮೂದಿಸಿ",
+    "enterAddress": "ನಿಮ್ಮ ವಿಳಾಸವನ್ನು ನಮೂದಿಸಿ",
+    "enterCity": "ನಿಮ್ಮ ನಗರವನ್ನು ನಮೂದಿಸಿ",
+    "enterState": "ನಿಮ್ಮ ರಾಜ್ಯವನ್ನು ನಮೂದಿಸಿ",
+    "enterPincode": "ನಿಮ್ಮ ಪಿನ್‌ಕೋಡ್ ಅನ್ನು ನಮೂದಿಸಿ"
+  },
+  "vehicleDetails": {
+    "title": "ವಾಹನದ ವಿವರಗಳು",
+    "vehicleNumber": "ವಾಹನ ಸಂಖ್ಯೆ",
+    "enterVehicleNumber": "ವಾಹನ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ",
+    "vehicleRC": "ವಾಹನ RC",
+    "selectCity": "ಕಾರ್ಯಾಚರಣೆಯ ನಗರವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "selectVehicleType": "ವಾಹನದ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "selectVehicleBodyType": "ವಾಹನದ ಬಾಡಿ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "selectVehicleBodyDetails": "ವಾಹನದ ಬಾಡಿ ವಿವರಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "uploaded": "ಅಪ್ಲೋಡ್ ಮಾಡಲಾಗಿದೆ"
+  },
+  "driverDetails": {
+    "title": "ಚಾಲಕರ ವಿವರಗಳು",
+    "driverName": "ಚಾಲಕರ ಹೆಸರು",
+    "driverLicense": "ಚಾಲಕರ ಲೈಸೆನ್ಸ್",
+    "enterDriverName": "ಚಾಲಕರ ಹೆಸರನ್ನು ನಮೂದಿಸಿ"
+  },
+  "navigation": {
+    "home": "ಮುಖಪುಟ",
+    "earnings": "ಹಣ",
+    "documents": "ದಾಖಲೆಗಳು",
+    "profile": "ಪ್ರೊಫೈಲ್",
+    "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "notifications": "ಅಧಿಸೂಚನೆಗಳು",
+    "camera": "ಕ್ಯಾಮೆರಾ"
+  },
+  "steps": {
+    "step1": "ಮಾಲೀಕ",
+    "step2": "ವಾಹನ",
+    "step3": "ಚಾಲಕ"
+  },
+  "vehicleTypes": {
+    "twoWheeler": "ಎರಡು ಚಕ್ರ",
+    "truck": "ಟ್ರಕ್",
+    "car": "ಕಾರ್"
+  },
+  "bodyTypes": {
+    "scooter": "ಸ್ಕೂಟರ್",
+    "bike": "ಬೈಕ್",
+    "sedan": "ಸೆಡಾನ್",
+    "hatchback": "ಹ್ಯಾಚ್‌ಬ್ಯಾಕ್",
+    "suv": "ಎಸ್‌ಯು‌ವಿ",
+    "sevenFeet": "7 ಅಡಿ (0.75 ಟನ್)",
+    "eightFeet": "8 ಅಡಿ (1.25 ಟನ್)",
+    "nineFeet": "9 ಅಡಿ (1.7 ಟನ್)",
+    "tenFeet": "10 ಅಡಿ (2.5 ಟನ್)",
+    "fourteenFeet": "14 ಅಡಿ (3.5 ಟನ್)",
+    "seventeenFeet": "17 ಅಡಿ (4.5 ಟನ್)"
+  },
+  "cities": {
+    "bangalore": "ಬೆಂಗಳೂರು",
+    "mumbai": "ಮುಂಬೈ",
+    "delhi": "ದೆಹಲಿ",
+    "chennai": "ಚೆನ್ನೈ",
+    "hyderabad": "ಹೈದರಾಬಾದ್",
+    "pune": "ಪುಣೆ",
+    "kolkata": "ಕೋಲ್ಕತ್ತಾ",
+    "ahmedabad": "ಅಹಮದಾಬಾದ್"
+  },
+  "brand": {
+    "brandName": "ಶಿಪ್ಟನ್",
+    "partner": "ಪಾಲುದಾರ"
+  }
+} 

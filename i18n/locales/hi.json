@@ -1,0 +1,115 @@
+{
+  "common": {
+    "continue": "जारी रखें",
+    "back": "वापस",
+    "done": "हो गया",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "upload": "अपलोड करें",
+    "select": "चुनें",
+    "required": "आवश्यक"
+  },
+  "language": {
+    "selectLanguage": "अपनी ऐप भाषा चुनें",
+    "language": "भाषा"
+  },
+  "phoneVerification": {
+    "title": "फोन सत्यापन",
+    "enterPhoneNumber": "अपना फोन नंबर दर्ज करें",
+    "phoneNumber": "फोन नंबर",
+    "sendOtp": "OTP भेजें",
+    "resendOtp": "OTP पुनः भेजें"
+  },
+  "otpVerification": {
+    "title": "OTP सत्यापन",
+    "enterOtp": "अपने फोन पर भेजे गए OTP को दर्ज करें",
+    "otp": "OTP",
+    "verifyOtp": "OTP सत्यापित करें",
+    "didntReceiveOtp": "OTP नहीं मिला?"
+  },
+  "terms": {
+    "title": "नियम और शर्तें",
+    "acceptTerms": "मैं नियम और शर्तें स्वीकार करता हूं",
+    "readTerms": "कृपया नियम और शर्तें पढ़ें और स्वीकार करें"
+  },
+  "ownerDetails": {
+    "title": "मालिक का विवरण",
+    "fullName": "पूरा नाम",
+    "email": "ईमेल",
+    "address": "पता",
+    "city": "शहर",
+    "state": "राज्य",
+    "pincode": "पिन कोड",
+    "enterFullName": "अपना पूरा नाम दर्ज करें",
+    "enterEmail": "अपना ईमेल पता दर्ज करें",
+    "enterAddress": "अपना पता दर्ज करें",
+    "enterCity": "अपना शहर दर्ज करें",
+    "enterState": "अपना राज्य दर्ज करें",
+    "enterPincode": "अपना पिन कोड दर्ज करें"
+  },
+  "vehicleDetails": {
+    "title": "वाहन का विवरण",
+    "vehicleNumber": "वाहन नंबर",
+    "enterVehicleNumber": "वाहन नंबर दर्ज करें",
+    "vehicleRC": "वाहन RC",
+    "selectCity": "कार्यक्षेत्र का शहर चुनें",
+    "selectVehicleType": "वाहन का प्रकार चुनें",
+    "selectVehicleBodyType": "वाहन के बॉडी का प्रकार चुनें",
+    "selectVehicleBodyDetails": "वाहन के बॉडी का विवरण चुनें",
+    "uploaded": "अपलोड किया गया"
+  },
+  "driverDetails": {
+    "title": "चालक का विवरण",
+    "driverName": "चालक का नाम",
+    "driverLicense": "चालक लाइसेंस",
+    "enterDriverName": "चालक का नाम दर्ज करें"
+  },
+  "navigation": {
+    "home": "होम",
+    "earnings": "कमाई",
+    "documents": "दस्तावेज",
+    "profile": "प्रोफाइल",
+    "settings": "सेटिंग्स",
+    "notifications": "सूचनाएं",
+    "camera": "कैमरा"
+  },
+  "steps": {
+    "step1": "मालिक",
+    "step2": "वाहन",
+    "step3": "चालक"
+  },
+  "vehicleTypes": {
+    "twoWheeler": "दोपहिया",
+    "truck": "ट्रक",
+    "car": "कार"
+  },
+  "bodyTypes": {
+    "scooter": "स्कूटर",
+    "bike": "बाइक",
+    "sedan": "सेडान",
+    "hatchback": "हैचबैक",
+    "suv": "एसयूवी",
+    "sevenFeet": "7 फीट (0.75 टन)",
+    "eightFeet": "8 फीट (1.25 टन)",
+    "nineFeet": "9 फीट (1.7 टन)",
+    "tenFeet": "10 फीट (2.5 टन)",
+    "fourteenFeet": "14 फीट (3.5 टन)",
+    "seventeenFeet": "17 फीट (4.5 टन)"
+  },
+  "cities": {
+    "bangalore": "बेंगलुरु",
+    "mumbai": "मुंबई",
+    "delhi": "दिल्ली",
+    "chennai": "चेन्नई",
+    "hyderabad": "हैदराबाद",
+    "pune": "पुणे",
+    "kolkata": "कोलकाता",
+    "ahmedabad": "अहमदाबाद"
+  },
+  "brand": {
+    "brandName": "शिप्टन",
+    "partner": "पार्टनर"
+  }
+} 

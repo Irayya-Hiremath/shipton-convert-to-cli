@@ -1,0 +1,115 @@
+{
+  "common": {
+    "continue": "Continue",
+    "back": "Back",
+    "done": "Done",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "upload": "Upload",
+    "select": "Select",
+    "required": "Required"
+  },
+  "language": {
+    "selectLanguage": "Select your app language",
+    "language": "Language"
+  },
+  "phoneVerification": {
+    "title": "Phone Verification",
+    "enterPhoneNumber": "Enter your phone number",
+    "phoneNumber": "Phone Number",
+    "sendOtp": "Send OTP",
+    "resendOtp": "Resend OTP"
+  },
+  "otpVerification": {
+    "title": "OTP Verification",
+    "enterOtp": "Enter the OTP sent to your phone",
+    "otp": "OTP",
+    "verifyOtp": "Verify OTP",
+    "didntReceiveOtp": "Didn't receive OTP?"
+  },
+  "terms": {
+    "title": "Terms & Conditions",
+    "acceptTerms": "I accept the terms and conditions",
+    "readTerms": "Please read and accept the terms and conditions"
+  },
+  "ownerDetails": {
+    "title": "Owner Details",
+    "fullName": "Full Name",
+    "email": "Email",
+    "address": "Address",
+    "city": "City",
+    "state": "State",
+    "pincode": "Pincode",
+    "enterFullName": "Enter your full name",
+    "enterEmail": "Enter your email address",
+    "enterAddress": "Enter your address",
+    "enterCity": "Enter your city",
+    "enterState": "Enter your state",
+    "enterPincode": "Enter your pincode"
+  },
+  "vehicleDetails": {
+    "title": "Vehicle Details",
+    "vehicleNumber": "Vehicle Number",
+    "enterVehicleNumber": "Enter vehicle number",
+    "vehicleRC": "Vehicle RC",
+    "selectCity": "Select the city of operation",
+    "selectVehicleType": "Select Vehicle Type",
+    "selectVehicleBodyType": "Select the vehicle body type",
+    "selectVehicleBodyDetails": "Select Vehicle Body Details",
+    "uploaded": "Uploaded"
+  },
+  "driverDetails": {
+    "title": "Driver Details",
+    "driverName": "Driver Name",
+    "driverLicense": "Driver License",
+    "enterDriverName": "Enter driver name"
+  },
+  "navigation": {
+    "home": "Home",
+    "earnings": "Earnings",
+    "documents": "Documents",
+    "profile": "Profile",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "camera": "Camera"
+  },
+  "steps": {
+    "step1": "Owner",
+    "step2": "Vehicle",
+    "step3": "Driver"
+  },
+  "vehicleTypes": {
+    "twoWheeler": "2W",
+    "truck": "Truck",
+    "car": "Car"
+  },
+  "bodyTypes": {
+    "scooter": "Scooter",
+    "bike": "Bike",
+    "sedan": "Sedan",
+    "hatchback": "Hatchback",
+    "suv": "SUV",
+    "sevenFeet": "7 feet (0.75 Ton)",
+    "eightFeet": "8 feet (1.25 Ton)",
+    "nineFeet": "9 Feet (1.7 Ton)",
+    "tenFeet": "10 Feet(2.5 tonne)",
+    "fourteenFeet": "14 feet (3.5 Ton)",
+    "seventeenFeet": "17 Feet(4.5 tonne)"
+  },
+  "cities": {
+    "bangalore": "Bangalore",
+    "mumbai": "Mumbai",
+    "delhi": "Delhi",
+    "chennai": "Chennai",
+    "hyderabad": "Hyderabad",
+    "pune": "Pune",
+    "kolkata": "Kolkata",
+    "ahmedabad": "Ahmedabad"
+  },
+  "brand": {
+    "brandName": "shipton",
+    "partner": "Partner"
+  }
+} 
