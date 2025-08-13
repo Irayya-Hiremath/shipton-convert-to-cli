@@ -1,0 +1,50 @@
+{
+  "common": {
+    "continue": "Continue",
+    "back": "Back",
+    "done": "Done",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "upload": "Upload",
+    "select": "Select",
+    "required": "Required"
+  },
+  "language": {
+    "selectLanguage": "Select your app language",
+    "language": "Language"
+  },
+  "phoneVerification": {
+    "title": "Phone Verification",
+    "enterPhoneNumber": "Enter your phone number",
+    "phoneNumber": "Phone Number",
+    "sendOtp": "Send OTP",
+    "resendOtp": "Resend OTP"
+  },
+  "otpVerification": {
+    "title": "OTP Verification",
+    "enterOtp": "Enter the OTP sent to your phone",
+    "otp": "OTP",
+    "verifyOtp": "Verify OTP",
+    "didntReceiveOtp": "Didn't receive OTP?"
+  },
+  "terms": {
+    "title": "Terms & Conditions",
+    "acceptTerms": "I accept the terms and conditions",
+    "readTerms": "Please read and accept the terms and conditions"
+  },
+  "navigation": {
+    "home": "Home",
+    "earnings": "Earnings",
+    "documents": "Documents",
+    "profile": "Profile",
+    "settings": "Settings",
+    "notifications": "Notifications",
+    "camera": "Camera"
+  },
+  "brand": {
+    "brandName": "shipton",
+    "partner": "Partner"
+  }
+}

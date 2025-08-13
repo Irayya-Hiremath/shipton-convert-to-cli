@@ -1,0 +1,38 @@
+{
+  "common": {
+    "continue": "ಮುಂದುವರಿಸಿ",
+    "back": "ಹಿಂದೆ",
+    "done": "ಮುಗಿದಿದೆ",
+    "cancel": "ರದ್ದುಮಾಡಿ",
+    "save": "ಉಳಿಸಿ",
+    "delete": "ಅಳಿಸಿ",
+    "edit": "ಸಂಪಾದಿಸಿ",
+    "upload": "ಅಪ್ಲೋಡ್ ಮಾಡಿ",
+    "select": "ಆಯ್ಕೆಮಾಡಿ",
+    "required": "ಅಗತ್ಯ"
+  },
+  "language": {
+    "selectLanguage": "ನಿಮ್ಮ ಅಪ್ಲಿಕೇಶನ್ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "language": "ಭಾಷೆ"
+  },
+  "phoneVerification": {
+    "title": "ಫೋನ್ ಪರಿಶೀಲನೆ",
+    "enterPhoneNumber": "ನಿಮ್ಮ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ",
+    "phoneNumber": "ಫೋನ್ ಸಂಖ್ಯೆ",
+    "sendOtp": "OTP ಕಳುಹಿಸಿ",
+    "resendOtp": "OTP ಮರುಕಳುಹಿಸಿ"
+  },
+  "navigation": {
+    "home": "ಮುಖಪುಟ",
+    "earnings": "ಹಣ",
+    "documents": "ದಾಖಲೆಗಳು",
+    "profile": "ಪ್ರೊಫೈಲ್",
+    "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "notifications": "ಅಧಿಸೂಚನೆಗಳು",
+    "camera": "ಕ್ಯಾಮೆರಾ"
+  },
+  "brand": {
+    "brandName": "ಶಿಪ್ಟನ್",
+    "partner": "ಪಾಲುದಾರ"
+  }
+}

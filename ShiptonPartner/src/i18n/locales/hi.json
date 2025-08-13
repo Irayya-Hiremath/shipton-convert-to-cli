@@ -1,0 +1,38 @@
+{
+  "common": {
+    "continue": "जारी रखें",
+    "back": "वापस",
+    "done": "हो गया",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "upload": "अपलोड करें",
+    "select": "चुनें",
+    "required": "आवश्यक"
+  },
+  "language": {
+    "selectLanguage": "अपनी ऐप भाषा चुनें",
+    "language": "भाषा"
+  },
+  "phoneVerification": {
+    "title": "फोन सत्यापन",
+    "enterPhoneNumber": "अपना फोन नंबर दर्ज करें",
+    "phoneNumber": "फोन नंबर",
+    "sendOtp": "OTP भेजें",
+    "resendOtp": "OTP पुनः भेजें"
+  },
+  "navigation": {
+    "home": "होम",
+    "earnings": "कमाई",
+    "documents": "दस्तावेज",
+    "profile": "प्रोफाइल",
+    "settings": "सेटिंग्स",
+    "notifications": "सूचनाएं",
+    "camera": "कैमरा"
+  },
+  "brand": {
+    "brandName": "शिप्टन",
+    "partner": "पार्टनर"
+  }
+}
